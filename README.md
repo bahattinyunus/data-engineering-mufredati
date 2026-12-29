@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# 🛢️ Data Engineering Müfredatı: Ham Veriden Otonom Zekaya
 
 > *"Veri yeni petroldür; ancak ham petrol rafine edilmeden bir motoru çalıştıramayacağı gibi, işlenmemiş veri de tek başına bir zeka üretemez. Veri mühendisi, dijital çağın rafineri mimarıdır."* — **Clive Humby (2006) & Sistem Mimarisi Yorumu**
