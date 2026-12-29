@@ -266,3 +266,10 @@ Bu müfredatın felsefesini besleyen temel eserler:
 Bu depo, Türkçe teknik literatüre derinlikli bir mühendislik kaynağı kazandırmak amacıyla oluşturulmuştur. Hata düzeltmeleri, yeni mimari diyagramlar veya laboratuvar senaryoları için [Katkıda Bulunma Rehberi](./CONTRIBUTING.md) üzerinden Pull Request gönderebilirsiniz.
 
 > *"Veriyi kontrol eden geleceği yönetir; ancak verinin mimarisini kuran, geleceği inşa eder."*
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
